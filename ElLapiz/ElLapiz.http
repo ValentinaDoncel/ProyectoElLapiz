@@ -1,0 +1,6 @@
+@ElLapiz_HostAddress = http://localhost:5157
+
+GET {{ElLapiz_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

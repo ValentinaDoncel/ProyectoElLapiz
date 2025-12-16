@@ -1,0 +1,13 @@
+# Archivos y carpetas de compilación
+bin/
+obj/
+
+# Archivos de Visual Studio
+.vs/
+
+# Archivos de configuración sensibles
+appsettings.Development.json
+
+# Archivos de dependencias
+project.lock.json
+project.fragment.lock.json
